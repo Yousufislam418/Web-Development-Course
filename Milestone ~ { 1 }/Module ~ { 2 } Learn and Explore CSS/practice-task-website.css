@@ -1,0 +1,38 @@
+p{
+    margin: 5px;
+    padding: 10px;
+    background-color: #a4c6e4;
+    border-radius: 10px;
+}
+.para-3{
+    border-radius: 10px;
+}
+
+.task-2-div, .task-3-div{
+    color: blueviolet;
+    display: none;
+}
+h1{
+    text-align: center;
+    font-family: Verdana;
+    color: blueviolet;
+}
+
+.task-2-div p{
+    text-align: center;
+    font-size: 23px;
+    color: #1607e7;
+    background-color: #a4c6e4;
+    padding: 15px;
+    border-radius: 10px;
+}
+.task-2-div ol{
+    font-size: 20px;
+}
+
+#task-3-para{
+    background-color: purple;
+    color: yellow;
+    font-size: 20px;
+    text-align: justify;
+}
