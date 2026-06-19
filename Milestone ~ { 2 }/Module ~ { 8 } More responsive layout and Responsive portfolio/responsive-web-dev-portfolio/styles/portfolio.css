@@ -178,8 +178,9 @@ footer {
 }
 
 .section-footer {
-    max-width: 1140px;
     display: flex;
+    max-width: 1230px;
+    margin: 20px;
     gap: 100px;
 }
 
@@ -209,7 +210,7 @@ footer form input {
 }
 
 footer form textarea {
-    width: 380px;
+    width: 300px;
     height: 80px;
     padding: 10px;
     border: none;
@@ -225,10 +226,50 @@ footer form textarea {
     display: none;
 }
 @media screen and (max-width: 576px) {
-.skills-container{
+.skills-container,
+.resume-container,
+.section-footer,
+.banner,
+nav, nav > ul
+{
     flex-direction: column;
 }
+.about-items{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
 }
+ .about .section-description{
+    /* padding-right: 50px; */
+    width: 90%;
+ }
+ nav > ul{
+    gap: 20px;
+ }
+.footer-column{
+    width: 100%;
+}
+.banner{
+    margin: 20px;
+}
+.header{
+    background-image: none;
+}
+.banner-profile-pic{
+    width: 100%;
+}
+.section-footer, .about{
+    padding: 20px;
+}
+}
+
+
+
+
+
+
+
+
+
 /* @media screen and (min-width: 576px) and (max-width: 992px) {
     .skills-container{
         display: grid;
